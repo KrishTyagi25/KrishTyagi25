@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Krish Tyagi</h1>
-<h3 align="center">Frontend Developer | MERN Stack Enthusiast | DSA Learner</h3>
+<h3 align="center">Full-Stack Developer| Competitive Coder</h3>
 
 ---
 
